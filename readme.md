@@ -4,9 +4,9 @@ A Next.js web application that helps people find essential support services like
 
 ## 🔗 Related Repositories
 
-**Backend API**: https://github.com/snehavsawant2029/server
+**Backend**: https://github.com/snehavsawant2029/sahayu-backend
 
-The frontend communicates with the FastAPI backend for all data operations including location services, AI chat responses, and service discovery.
+
 
 ## 📋 What This Application Does
 
